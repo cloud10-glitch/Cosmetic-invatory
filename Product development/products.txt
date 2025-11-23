@@ -1,0 +1,22 @@
+Vitamin C Serum, Garnier, 200, 1000, France
+
+Skin Cleanser, Cetaphil, 100, 280, Switzerland
+
+Sunscreen, Aqualogica, 84, 700, India
+
+Moisturizer, Neutrogena, 212, 800, USA
+
+Face Wash, Himalaya, 18, 200, Nepal
+
+Anti-Age Cream, Olay, 58, 750, USA
+
+Lip Balm, Maybelline, 30, 500, USA
+
+Eye Cream, L’Oréal, 423, 550, France
+
+Body Lotion, Dove, 185, 320, UK
+
+Hand Cream, Nivea, 1, 250, Germany
+
+BB Cream, Lakmé, 53, 520, India
+

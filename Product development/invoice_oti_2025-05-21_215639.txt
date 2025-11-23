@@ -1,0 +1,15 @@
+                    WeCare Beauty & Skin Care
+                    Budanilkhantha 10, Kathmandu
+
+Customer Name: oti
+Date of Purchase: 2025-05-21
+
+============================== Invoice ==============================
+Product         Brand         Qty  Free  Unit    Total 
+------------------------------------------------------------
+Sunscreen      Aqualogica   23   7    1400.0  32200.0
+------------------------------------------------------------
+Grand Total:                                    32200.0
+============================================================
+Thank you for shopping with us!
+Owner: Oti Limbu
